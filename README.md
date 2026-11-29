@@ -15,6 +15,7 @@ In 2026, most "free" calculator websites are lead-generation funnels for paid se
 ## Career & Salary
 
 - **[Salario](https://salario.io/)** — Free US salary calculator covering 530+ metro areas × 800+ occupations. BLS OEWS data with cost-of-living adjustment. Methodology cites BLS OEWS, BLS LAU, Census ACS.
+- [PayCalcUSA](https://paycalcusa.com) — Free paycheck calculator for all 50 US states; see take-home pay after tax, plus salary-to-hourly and overtime converters.
 
 ## Construction & Home
 
